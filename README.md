@@ -70,6 +70,7 @@ Quick links:
 * [Excalidraw AI](https://excalidraw.com) – Infinite canvas tool that converts rough hand-drawn sketches into structured diagrams.
 * [Fabric](https://github.com/danielmiessler/fabric) – Open-source prompt framework designed to collect, organize, and apply AI prompts across daily tasks.
 * [Tableau Public](https://public.tableau.com) – Free platform to visualize and analyze datasets.
+* [ReMynd](https://remyndai.com) – macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ---
 
