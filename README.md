@@ -16,6 +16,7 @@ Quick links:
 * [DeepSeek](https://chat.deepseek.com) – High-powered open reasoning model for technical tasks and logic.
 * [NotebookLM](https://notebooklm.google.com) – Upload PDFs or notes and get a hyper-targeted notebook assistant and custom audio summaries.
 * [Perplexity](https://perplexity.ai) – Search engine replacement with direct source citations.
+* [Seb AI](https://sebaioffical.lovable.app) - Free AI chat, no sign-up. Unlimited free-model messages (S1 Mini/S1/S1 Pro/S2/Coder/S3), 12 premium messages/day (S4/S4.1), SebImage V1 free/V1.2 premium, API, tools and reasoning supported; all models trained by Seb AI Inc.
 * [Zotero](https://www.zotero.org/) – Free reference manager with open-source plugins for automated PDF indexing and research assistance.
 
 ---
